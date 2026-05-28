@@ -1,0 +1,415 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Fira+Code:wght@300;400;500;600&display=swap');
+
+:root {
+  --bg: #050710;
+  --surface: #0c0e1a;
+  --surface2: #111428;
+  --border: #1a1f3a;
+  --btc: #f7931a;
+  --eth: #627eea;
+  --sol: #9945ff;
+  --text: #e2e8f0;
+  --muted: #64748b;
+  --green: #22d3a5;
+  --red: #f43f5e;
+  --yellow: #fbbf24;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* HERO */
+.hero {
+  min-height: 220px;
+  background: linear-gradient(135deg, #050710 0%, #0a0d1f 40%, #0d1030 100%);
+  border-bottom: 1px solid var(--border);
+  padding: 52px 64px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(247,147,26,0.06) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 30%, rgba(98,126,234,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 60% 80%, rgba(153,69,255,0.06) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.hero-left { position: relative; }
+
+.hero-tag {
+  display: inline-block;
+  background: linear-gradient(90deg, rgba(247,147,26,0.2), rgba(153,69,255,0.2));
+  border: 1px solid rgba(247,147,26,0.3);
+  color: var(--btc);
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  letter-spacing: 3px;
+  padding: 5px 16px;
+  border-radius: 20px;
+  margin-bottom: 18px;
+}
+
+.hero-title {
+  font-size: clamp(30px, 4.5vw, 52px);
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+
+.hero-title .btc-color { color: var(--btc); }
+.hero-title .eth-color { color: var(--eth); }
+.hero-title .sol-color { color: var(--sol); }
+
+.hero-sub {
+  font-family: 'Fira Code', monospace;
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 1px;
+}
+
+.hero-right {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.hero-stat {
+  text-align: center;
+  min-width: 90px;
+}
+
+.hero-stat-value {
+  font-family: 'Fira Code', monospace;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.hero-stat-label {
+  font-size: 10px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* LAYOUT */
+.container { max-width: 1200px; margin: 0 auto; padding: 48px 64px; }
+
+.section { margin-bottom: 64px; }
+
+.section-tag {
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--muted);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.section-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 28px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+/* COIN CARDS */
+.coin-row { display: flex; flex-direction: column; gap: 20px; margin-bottom: 32px; }
+
+.coin-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 260px 1fr auto;
+  align-items: stretch;
+  transition: border-color 0.3s;
+}
+
+.coin-card:hover { border-color: rgba(255,255,255,0.15); }
+
+.coin-identity {
+  padding: 24px 28px;
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.coin-icon {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.btc-bg { background: rgba(247,147,26,0.12); border: 1px solid rgba(247,147,26,0.25); }
+.eth-bg { background: rgba(98,126,234,0.12); border: 1px solid rgba(98,126,234,0.25); }
+.sol-bg { background: rgba(153,69,255,0.12); border: 1px solid rgba(153,69,255,0.25); }
+
+.coin-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.coin-ticker {
+  font-family: 'Fira Code', monospace;
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.coin-tag {
+  display: inline-block;
+  font-family: 'Fira Code', monospace;
+  font-size: 9px;
+  letter-spacing: 1px;
+  padding: 3px 10px;
+  border-radius: 3px;
+  text-transform: uppercase;
+}
+
+.tag-store { background: rgba(247,147,26,0.12); color: var(--btc); border: 1px solid rgba(247,147,26,0.2); }
+.tag-smart { background: rgba(98,126,234,0.12); color: var(--eth); border: 1px solid rgba(98,126,234,0.2); }
+.tag-speed { background: rgba(153,69,255,0.12); color: var(--sol); border: 1px solid rgba(153,69,255,0.2); }
+
+.coin-metrics {
+  padding: 24px 28px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  align-content: center;
+}
+
+.metric-block { }
+.metric-label {
+  font-family: 'Fira Code', monospace;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: var(--muted);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.metric-value {
+  font-family: 'Fira Code', monospace;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.coin-chart {
+  padding: 20px 24px;
+  border-left: 1px solid var(--border);
+  width: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* CHART CONTAINERS */
+.chart-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px;
+  margin-bottom: 24px;
+}
+
+.chart-label {
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+/* RISK TABLE */
+.risk-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Fira Code', monospace;
+  font-size: 12px;
+}
+
+.risk-table th {
+  background: var(--surface2);
+  color: var(--muted);
+  text-align: left;
+  padding: 12px 16px;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--border);
+}
+
+.risk-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+
+.risk-table tr:last-child td { border-bottom: none; }
+.risk-table tr:hover td { background: var(--surface2); }
+
+.table-wrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 32px;
+}
+
+/* RISK METER */
+.risk-meter {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.risk-item { }
+.risk-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+.risk-coin-name { font-weight: 600; font-size: 13px; }
+.risk-score {
+  font-family: 'Fira Code', monospace;
+  font-size: 12px;
+}
+.risk-bar-track {
+  height: 6px;
+  background: var(--border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.risk-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 1.2s ease;
+}
+
+/* INSIGHTS */
+.insight-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 32px; }
+
+.insight-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 24px;
+}
+
+.insight-icon { font-size: 24px; margin-bottom: 12px; }
+.insight-title { font-size: 14px; font-weight: 600; color: var(--text); margin-bottom: 8px; }
+.insight-text { font-size: 12px; color: #94a3b8; line-height: 1.7; }
+
+/* RECOMMENDATION */
+.rec-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 32px; }
+
+.rec-card {
+  border-radius: 10px;
+  padding: 24px;
+  border: 1px solid;
+  text-align: center;
+}
+
+.rec-btc { background: rgba(247,147,26,0.06); border-color: rgba(247,147,26,0.25); }
+.rec-eth { background: rgba(98,126,234,0.06); border-color: rgba(98,126,234,0.25); }
+.rec-sol { background: rgba(153,69,255,0.06); border-color: rgba(153,69,255,0.25); }
+
+.rec-coin { font-family: 'Fira Code', monospace; font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+.rec-action {
+  display: inline-block;
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+  padding: 5px 16px;
+  border-radius: 20px;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+.action-acc { background: rgba(34,211,165,0.15); color: var(--green); border: 1px solid rgba(34,211,165,0.3); }
+.action-hold { background: rgba(251,191,36,0.12); color: var(--yellow); border: 1px solid rgba(251,191,36,0.25); }
+.action-speculative { background: rgba(153,69,255,0.12); color: var(--sol); border: 1px solid rgba(153,69,255,0.3); }
+
+.rec-weight { font-size: 28px; font-weight: 700; margin-bottom: 4px; }
+.rec-label { font-size: 10px; color: var(--muted); letter-spacing: 1px; text-transform: uppercase; }
+.rec-desc { font-size: 11px; color: #94a3b8; line-height: 1.7; margin-top: 12px; }
+
+.pill-risk {
+  display: inline-block;
+  font-family: 'Fira Code', monospace;
+  font-size: 9px;
+  padding: 2px 8px;
+  border-radius: 3px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.risk-low { background: rgba(34,211,165,0.12); color: var(--green); border: 1px solid rgba(34,211,165,0.25); }
+.risk-med { background: rgba(251,191,36,0.12); color: var(--yellow); border: 1px solid rgba(251,191,36,0.25); }
+.risk-high { background: rgba(244,63,94,0.12); color: var(--red); border: 1px solid rgba(244,63,94,0.25); }
+
+/* DISCLAIMER */
+.disclaimer {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px 24px;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.7;
+  margin-top: 40px;
+}
+
+/* FOOTER */
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 24px 64px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-text {
+  font-family: 'Fira Code', monospace;
+  font-size: 10px;
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  .coin-card { grid-template-columns: 1fr; }
+  .coin-chart { width: 100%; border-left: none; border-top: 1px solid var(--border); }
+  .coin-metrics { grid-template-columns: repeat(2, 1fr); }
+  .rec-grid { grid-template-columns: 1fr; }
+  .container { padding: 28px 20px; }
+  .hero { padding: 32px 20px; }
+  .footer { padding: 20px; flex-direction: column; gap: 10px; }
+}

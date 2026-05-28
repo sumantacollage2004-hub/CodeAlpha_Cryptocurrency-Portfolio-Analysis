@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crypto Portfolio Analysis — BTC · ETH · SOL | May 2026</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-left">
+    <div class="hero-tag">◆ CRYPTO PORTFOLIO · RISK ANALYSIS · 12-MONTH REVIEW</div>
+    <h1 class="hero-title">
+      <span class="btc-color">₿</span> <span class="eth-color">Ξ</span> <span class="sol-color">◎</span><br>
+      Cryptocurrency<br>Portfolio Analysis
+    </h1>
+    <p class="hero-sub">Bitcoin · Ethereum · Solana &nbsp;|&nbsp; May 2025 – May 2026</p>
+  </div>
+  <div class="hero-right">
+    <div class="hero-stat">
+      <div class="hero-stat-value" style="color:var(--btc)">~$104K</div>
+      <div class="hero-stat-label">BTC Price</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-value" style="color:var(--eth)">~$2,520</div>
+      <div class="hero-stat-label">ETH Price</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-value" style="color:var(--sol)">~$170</div>
+      <div class="hero-stat-label">SOL Price</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-value" style="color:var(--green)">+18%</div>
+      <div class="hero-stat-label">BTC 12M Return</div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- COIN PROFILES -->
+  <div class="section">
+    <div class="section-tag">01 — Asset Profiles</div>
+    <h2 class="section-title">Cryptocurrency Snapshots</h2>
+    <div class="coin-row">
+
+      <!-- BITCOIN -->
+      <div class="coin-card">
+        <div class="coin-identity">
+          <div class="coin-icon btc-bg">₿</div>
+          <div class="coin-name">Bitcoin</div>
+          <div class="coin-ticker">BTC · Rank #1</div>
+          <div class="coin-tag tag-store">Store of Value</div>
+        </div>
+        <div class="coin-metrics">
+          <div class="metric-block">
+            <div class="metric-label">Price (May'26)</div>
+            <div class="metric-value" style="color:var(--btc)">~$104,000</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">Market Cap</div>
+            <div class="metric-value">~$2.06T</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">12M Return</div>
+            <div class="metric-value" style="color:var(--green)">+18%</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">ATH 2025</div>
+            <div class="metric-value" style="color:var(--yellow)">$126,000</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">Dominance</div>
+            <div class="metric-value">~58%</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">Volatility (90D)</div>
+            <div class="metric-value" style="color:var(--yellow)">Medium</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">Halving</div>
+            <div class="metric-value">Apr 2024 ✓</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">Risk Level</div>
+            <div class="metric-value"><span class="pill-risk risk-med">Medium</span></div>
+          </div>
+        </div>
+        <div class="coin-chart">
+          <div style="font-family:'Fira Code',monospace;font-size:9px;color:var(--muted);letter-spacing:1px;margin-bottom:8px;text-transform:uppercase">12M Trend</div>
+          <canvas id="btcMini" height="100"></canvas>
+        </div>
+      </div>
+
+      <!-- ETHEREUM -->
+      <div class="coin-card">
+        <div class="coin-identity">
+          <div class="coin-icon eth-bg">Ξ</div>
+          <div class="coin-name">Ethereum</div>
+          <div class="coin-ticker">ETH · Rank #2</div>
+          <div class="coin-tag tag-smart">Smart Contracts</div>
+        </div>
+        <div class="coin-metrics">
+          <div class="metric-block">
+            <div class="metric-label">Price (May'26)</div>
+            <div class="metric-value" style="color:var(--eth)">~$2,520</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">Market Cap</div>
+            <div class="metric-value">~$304B</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">12M Return</div>
+            <div class="metric-value" style="color:var(--red)">−15%</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">ATH 2025</div>
+            <div class="metric-value" style="color:var(--yellow)">$4,950</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">Staking Yield</div>
+            <div class="metric-value">~3.8% APR</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">Volatility (90D)</div>
+            <div class="metric-value" style="color:var(--yellow)">Med-High</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">L2 Ecosystem</div>
+            <div class="metric-value">Dominant</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">Risk Level</div>
+            <div class="metric-value"><span class="pill-risk risk-med">Medium</span></div>
+          </div>
+        </div>
+        <div class="coin-chart">
+          <div style="font-family:'Fira Code',monospace;font-size:9px;color:var(--muted);letter-spacing:1px;margin-bottom:8px;text-transform:uppercase">12M Trend</div>
+          <canvas id="ethMini" height="100"></canvas>
+        </div>
+      </div>
+
+      <!-- SOLANA -->
+      <div class="coin-card">
+        <div class="coin-identity">
+          <div class="coin-icon sol-bg">◎</div>
+          <div class="coin-name">Solana</div>
+          <div class="coin-ticker">SOL · Rank #5–6</div>
+          <div class="coin-tag tag-speed">High Speed L1</div>
+        </div>
+        <div class="coin-metrics">
+          <div class="metric-block">
+            <div class="metric-label">Price (May'26)</div>
+            <div class="metric-value" style="color:var(--sol)">~$170</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">Market Cap</div>
+            <div class="metric-value">~$83B</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">12M Return</div>
+            <div class="metric-value" style="color:var(--red)">−43%</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">ATH 2025</div>
+            <div class="metric-value" style="color:var(--yellow)">$294</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">ETF Status</div>
+            <div class="metric-value">Live Oct'25</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">Volatility (90D)</div>
+            <div class="metric-value" style="color:var(--red)">High (~80%)</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">Dev Rank</div>
+            <div class="metric-value">#2 Globally</div>
+          </div>
+          <div class="metric-block">
+            <div class="metric-label">Risk Level</div>
+            <div class="metric-value"><span class="pill-risk risk-high">High</span></div>
+          </div>
+        </div>
+        <div class="coin-chart">
+          <div style="font-family:'Fira Code',monospace;font-size:9px;color:var(--muted);letter-spacing:1px;margin-bottom:8px;text-transform:uppercase">12M Trend</div>
+          <canvas id="solMini" height="100"></canvas>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- PRICE PERFORMANCE CHART -->
+  <div class="section">
+    <div class="section-tag">02 — Performance</div>
+    <h2 class="section-title">12-Month Normalised Price Performance</h2>
+    <div class="chart-box">
+      <div class="chart-label">Indexed Returns (May 2025 = 100) — All Three Assets Compared</div>
+      <canvas id="perfChart" height="320"></canvas>
+    </div>
+  </div>
+
+  <!-- RISK ANALYSIS -->
+  <div class="section">
+    <div class="section-tag">03 — Risk Analysis</div>
+    <h2 class="section-title">Risk Profile & Volatility Assessment</h2>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:32px">
+      <div class="chart-box">
+        <div class="chart-label">30D Realised Volatility (%) — Higher = Riskier</div>
+        <canvas id="volChart" height="260"></canvas>
+      </div>
+      <div class="chart-box">
+        <div class="chart-label">Monthly Returns Heatmap (12 Months)</div>
+        <canvas id="returnsChart" height="260"></canvas>
+      </div>
+    </div>
+
+    <!-- RISK TABLE -->
+    <div class="table-wrap">
+      <table class="risk-table">
+        <thead>
+          <tr>
+            <th>Asset</th>
+            <th>Price May'26</th>
+            <th>12M Return</th>
+            <th>ATH 2025</th>
+            <th>Drawdown from ATH</th>
+            <th>Volatility (90D)</th>
+            <th>Sharpe Ratio</th>
+            <th>Market Cap</th>
+            <th>Risk Rating</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong style="color:var(--btc)">₿ Bitcoin</strong></td>
+            <td>~$104,000</td>
+            <td><span style="color:var(--green)">+18%</span></td>
+            <td>$126,000</td>
+            <td><span style="color:var(--red)">−17.5%</span></td>
+            <td>~45% ann.</td>
+            <td>0.82</td>
+            <td>~$2.06T</td>
+            <td><span class="pill-risk risk-med">Medium</span></td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--eth)">Ξ Ethereum</strong></td>
+            <td>~$2,520</td>
+            <td><span style="color:var(--red)">−15%</span></td>
+            <td>$4,950</td>
+            <td><span style="color:var(--red)">−49%</span></td>
+            <td>~62% ann.</td>
+            <td>−0.24</td>
+            <td>~$304B</td>
+            <td><span class="pill-risk risk-med">Medium-High</span></td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--sol)">◎ Solana</strong></td>
+            <td>~$170</td>
+            <td><span style="color:var(--red)">−43%</span></td>
+            <td>$294</td>
+            <td><span style="color:var(--red)">−42.2%</span></td>
+            <td>~80% ann.</td>
+            <td>−1.12</td>
+            <td>~$83B</td>
+            <td><span class="pill-risk risk-high">High</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="chart-box">
+      <div class="chart-label">Portfolio Risk Radar — 6 Dimensions</div>
+      <canvas id="riskRadar" height="340"></canvas>
+    </div>
+  </div>
+
+  <!-- KEY INSIGHTS -->
+  <div class="section">
+    <div class="section-tag">04 — Insights</div>
+    <h2 class="section-title">Key Findings & Market Intelligence</h2>
+    <div class="insight-grid">
+      <div class="insight-card">
+        <div class="insight-icon">₿</div>
+        <div class="insight-title">Bitcoin: Institutional Maturation</div>
+        <div class="insight-text">Bitcoin surged to an all-time high of $126,000 in October 2025 before correcting. Despite finishing 2025 slightly negative in year-over-year terms, BTC is up ~480% from its 2023 lows. Spot ETF inflows continue to reduce volatility relative to prior cycles. Bitwise projects BTC may become less volatile than Nvidia. Citigroup's 12-month target: $143,000.</div>
+      </div>
+      <div class="insight-card">
+        <div class="insight-icon">Ξ</div>
+        <div class="insight-title">Ethereum: Layer-2 Growth, Price Lag</div>
+        <div class="insight-text">Ethereum rallied 250% to an ATH of $4,950 in August 2025 before a sharp correction. Its L2 ecosystem (Arbitrum, Optimism, Base, zkSync) now handles millions of daily transactions, but this has compressed on-chain fee revenue for ETH itself. Goldman Sachs cut ETH exposure by 70% in Q1 2026. Staking yield of ~3.8% provides a cushion for long-term holders.</div>
+      </div>
+      <div class="insight-card">
+        <div class="insight-icon">◎</div>
+        <div class="insight-title">Solana: High Beta, High Reward Potential</div>
+        <div class="insight-text">SOL hit its ATH of $294.16 on Jan 19, 2025 amid TRUMP memecoin excitement. It has since corrected ~42% and shows ~80% realized volatility — far higher than BTC or ETH. However, Solana ranked 2nd globally for developer inflows in 2025 (11,500+ new developers), and its Firedancer validator client is transforming network performance. Spot SOL ETFs launched in October 2025.</div>
+      </div>
+      <div class="insight-card">
+        <div class="insight-icon">📉</div>
+        <div class="insight-title">Correlation & Drawdown Risks</div>
+        <div class="insight-text">All three assets remain significantly correlated during sharp market selloffs — when Bitcoin dipped below $78,000 in early 2026, SOL fell 5% and ETH followed. SOL exhibits the highest drawdown sensitivity among the three. A global risk-off environment (rate hikes, macro shocks) would likely compress all three assets simultaneously, limiting diversification benefits within this portfolio.</div>
+      </div>
+      <div class="insight-card">
+        <div class="insight-icon">🏛</div>
+        <div class="insight-title">Regulatory Tailwind</div>
+        <div class="insight-text">The CLARITY Act (cleared the US Senate Banking Committee) creates a framework for digital asset classification, benefiting XRP, SOL, and others. This is a structural tailwind. The pro-crypto regulatory environment under the current US administration is providing sustained institutional confidence. The SEC's evolving stance on staking (now included in SOL ETFs) is a positive development.</div>
+      </div>
+      <div class="insight-card">
+        <div class="insight-icon">📊</div>
+        <div class="insight-title">Portfolio Allocation Insight</div>
+        <div class="insight-text">For a balanced risk approach, a 60/30/10 allocation (BTC/ETH/SOL) manages downside while preserving upside exposure. Conservative investors may prefer 70/25/5. Given Ethereum's current underperformance and deep drawdown from ATH, it represents a potential mean-reversion opportunity with lower drawdown risk than SOL. BTC remains the anchor holding.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RECOMMENDATIONS -->
+  <div class="section">
+    <div class="section-tag">05 — Recommendations</div>
+    <h2 class="section-title">Portfolio Recommendations</h2>
+    <div class="rec-grid">
+      <div class="rec-card rec-btc">
+        <div class="rec-coin" style="color:var(--btc)">₿ BTC</div>
+        <div class="rec-action action-acc">Accumulate</div>
+        <div class="rec-weight" style="color:var(--btc)">60%</div>
+        <div class="rec-label">Suggested Portfolio Weight</div>
+        <div class="rec-desc">Core holding. Institutional adoption via ETFs, post-halving tailwinds, and Citigroup's $143K target support a bullish thesis. Best risk-adjusted return among the three. Add on dips below $95,000.</div>
+      </div>
+      <div class="rec-card rec-eth">
+        <div class="rec-coin" style="color:var(--eth)">Ξ ETH</div>
+        <div class="rec-action action-hold">Hold / Add</div>
+        <div class="rec-weight" style="color:var(--eth)">30%</div>
+        <div class="rec-label">Suggested Portfolio Weight</div>
+        <div class="rec-desc">Trading near multi-year lows vs BTC ratio. L2 ecosystem growth and ~3.8% staking yield provide fundamental support. Deep drawdown from $4,950 ATH suggests mean-reversion opportunity. Hold current positions; add below $2,200.</div>
+      </div>
+      <div class="rec-card rec-sol">
+        <div class="rec-coin" style="color:var(--sol)">◎ SOL</div>
+        <div class="rec-action action-speculative">Speculative</div>
+        <div class="rec-weight" style="color:var(--sol)">10%</div>
+        <div class="rec-label">Suggested Portfolio Weight</div>
+        <div class="rec-desc">Highest risk, highest upside potential. Firedancer upgrade, developer momentum, and staked ETF flows create a compelling long-term bull case. VanEck targets $3,211 by 2030. Size position prudently (5–12% max). Accept high drawdown risk.</div>
+      </div>
+    </div>
+
+    <div class="disclaimer">
+      <strong>Disclaimer:</strong> This cryptocurrency portfolio analysis is prepared purely for educational purposes and does not constitute investment advice, financial guidance, or a solicitation to buy or sell digital assets. Cryptocurrency markets are highly volatile and speculative. You could lose all of your capital. Data sourced from CoinGecko, CoinShares, Messari, OANDA MarketPulse, Coinbase, Cryptonews, Atomic Wallet, and public market reports as of May 2026. Past performance is not indicative of future results. Always conduct your own due diligence and consult a qualified financial advisor before investing.
+    </div>
+  </div>
+
+</div><!-- end container -->
+
+<div class="footer">
+  <div class="footer-text">Crypto Portfolio Analysis · BTC · ETH · SOL · May 2026</div>
+  <div class="footer-text">Data: CoinGecko · CoinShares · Messari · Coinbase · OANDA</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
